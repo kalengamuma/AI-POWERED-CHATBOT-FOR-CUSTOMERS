@@ -1,0 +1,101 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Service AI Chatbot - Zambia</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="chat-container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div>
+                <h2>🤖 AI Support</h2>
+                <p>24/7 Customer Service for Zambia</p>
+            </div>
+
+            <div class="quick-actions">
+                <h3>Quick Actions</h3>
+                <button class="action-btn" onclick="quickAction('account')">👤 Account Help</button>
+                <button class="action-btn" onclick="quickAction('billing')">💳 Billing Issues</button>
+                <button class="action-btn" onclick="quickAction('technical')">⚙️ Technical Support</button>
+                <button class="action-btn" onclick="quickAction('products')">📦 Product Info</button>
+                <button class="action-btn" onclick="quickAction('complaints')">📝 File Complaint</button>
+                <button class="action-btn" onclick="quickAction('feedback')">⭐ Give Feedback</button>
+            </div>
+
+            <div class="stats">
+                <div class="stat-item">
+                    <span>Avg Response Time:</span>
+                    <span class="stat-value">< 1 min</span>
+                </div>
+                <div class="stat-item">
+                    <span>Satisfaction Rate:</span>
+                    <span class="stat-value">98%</span>
+                </div>
+                <div class="stat-item">
+                    <span>Issues Resolved:</span>
+                    <span class="stat-value">15,420+</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Chat Area -->
+        <div class="chat-main">
+            <div class="chat-header">
+                <div class="header-info">
+                    <div class="bot-avatar">🤖</div>
+                    <div>
+                        <h3>Customer Support AI</h3>
+                        <div class="status">
+                            <div class="status-dot"></div>
+                            <span>Online - Ready to help</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot">
+                    <div class="message-avatar">🤖</div>
+                    <div class="message-content">
+                        <div class="message-bubble">
+                            Hello! Welcome to our Customer Support. I'm here to help you 24/7. How can I assist you today?
+                        </div>
+                        <div class="quick-replies">
+                            <button class="quick-reply-btn" onclick="sendQuickReply('I have a billing question')">💳 Billing</button>
+                            <button class="quick-reply-btn" onclick="sendQuickReply('Technical issue')">⚙️ Tech Support</button>
+                            <button class="quick-reply-btn" onclick="sendQuickReply('Product information')">📦 Products</button>
+                            <button class="quick-reply-btn" onclick="sendQuickReply('Account help')">👤 Account</button>
+                        </div>
+                        <div class="message-time">Just now</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <div class="suggested-topics">
+                    <span style="color: #718096; font-size: 0.85em;">Popular topics:</span>
+                    <span class="topic-chip">📱 Mobile Money</span>
+                    <span class="topic-chip">🔐 Password Reset</span>
+                    <span class="topic-chip">📍 Branch Locations</span>
+                </div>
+                <div class="input-container">
+                    <button class="attachment-btn" onclick="handleAttachment()">📎</button>
+                    <input type="text" class="chat-input" id="chatInput" placeholder="Type your message here...">
+                    <button class="send-btn" id="sendBtn" onclick="sendMessage()">➤</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="notification" id="notification">
+        <span>✅</span>
+        <span id="notificationText">Message sent!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
