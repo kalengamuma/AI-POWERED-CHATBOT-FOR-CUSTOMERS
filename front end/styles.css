@@ -298,7 +298,7 @@ body {
 
 /* Input Area */
 .chat-input-area {
-    padding: 25px;
+    padding: none;
     background: white;
     border-top: 1px solid #e2e8f0;
 }
